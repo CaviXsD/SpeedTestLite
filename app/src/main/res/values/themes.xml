@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.SpeedTestLite" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#F5F5F7</item>
+        <item name="android:statusBarColor">#F5F5F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorSecondaryContainer">#20888888</item>
+    </style>
+</resources>
